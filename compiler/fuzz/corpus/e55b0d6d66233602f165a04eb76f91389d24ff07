@@ -1,0 +1,4 @@
+proc p() -> int
+  requires true
+  ensures true
+ decrea2turn 0

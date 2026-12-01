@@ -1,0 +1,5 @@
+pr pires true
+  ensures trureqdecreases 0
+=
+  re p() -4> intreq
+ decreases turn 0
