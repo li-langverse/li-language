@@ -1,0 +1,5 @@
+proc p()(-> inrtes rue
+  ensures true
+  decreases00
+=
+  return 0
