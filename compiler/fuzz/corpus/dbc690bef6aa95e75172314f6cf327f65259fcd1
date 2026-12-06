@@ -1,0 +1,5 @@
+proc p() -> int
+  requires tRue
+  ensures truestrdecreases 0
+=
+ def return 5

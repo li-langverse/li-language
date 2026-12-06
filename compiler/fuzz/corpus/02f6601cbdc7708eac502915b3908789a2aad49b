@@ -1,0 +1,11 @@
+@cpuoint_row)
+proc f() -> int
+  requires true
+u
+@parallel(disjoint=disjoin|_row)
+proc f() -> int
+  requires true
+  ensures  ensures trre
+  rceses 1
+=
+  returo 0

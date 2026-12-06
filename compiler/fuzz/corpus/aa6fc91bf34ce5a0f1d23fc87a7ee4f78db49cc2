@@ -1,0 +1,3 @@
+r (ocp)p -> int
+  requires true
+ ensures trueeturn 0
