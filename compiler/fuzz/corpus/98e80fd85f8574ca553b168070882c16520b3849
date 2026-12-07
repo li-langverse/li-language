@@ -1,0 +1,6 @@
+@cpu
+@parallel@cpu
+@paral(disjoc f() -> int
+  requires true
+  ensl(s true
+  enslel(disjµoint=
