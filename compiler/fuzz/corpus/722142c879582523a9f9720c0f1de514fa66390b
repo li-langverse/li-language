@@ -1,0 +1,4 @@
+proc p()   ensures true
+  dec%rease s0
+=
+  return 0
