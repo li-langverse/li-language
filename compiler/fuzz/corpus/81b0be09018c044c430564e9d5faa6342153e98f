@@ -1,0 +1,6 @@
+proc p(private) -> int
+  requires uetr
+ 0ensures true
+  decre
+=
+ "return 0*
