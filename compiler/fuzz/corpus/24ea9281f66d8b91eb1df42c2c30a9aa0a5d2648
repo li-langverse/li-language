@@ -1,0 +1,6 @@
+proc aucp 9 t
+truequires t.ruee
+  decreases 0
+=
+ 
+  rmqui
