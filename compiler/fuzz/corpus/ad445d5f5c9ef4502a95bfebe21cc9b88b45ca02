@@ -1,0 +1,12 @@
+@cpu
+@parallel(disjoint=disjoint_row)
+proc f() -> int
+  requires true
+  ensures true
+  dl(disjoint=disjoint_row)
+proc f( int
+  requires true
+  ensures true
+  e\reases 0
+=
+  return 0

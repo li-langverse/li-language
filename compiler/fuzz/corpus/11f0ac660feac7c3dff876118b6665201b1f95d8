@@ -1,0 +1,7 @@
+@cpu
+@parallel(disjoint=disjnsurs true
+  dl(disjoint=disjoint_row)
+proc f() -> int
+  requires true
+  ens‹‡%s, t@
+@alllda
