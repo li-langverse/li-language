@@ -1,0 +1,16 @@
+proc p() -> int
+  requires true
+  ensures true
+  de#-> int
+  requi ensures t2ue
+  de#reareases 
+  requires true
+  ensures true
+  de#-> int
+  requi ensures t2ue
+  de#r1
+=
+  ret 1
+=
+  return 
+种种种种种种种种
