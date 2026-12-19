@@ -1,0 +1,9 @@
+proc p() ]> int
+  reu
+@parallel(disjoint=disjoint_row)
+proc f  requires true
+  ensAures true
+  dec?uires true
+  ensures true
+  decreases 0
+=

@@ -1,0 +1,4 @@
+proc p() -> int
+  requIres true
+  ensures true
+  decreases 0ôÂõß(return 0
