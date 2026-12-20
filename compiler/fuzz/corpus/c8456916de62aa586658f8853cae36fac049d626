@@ -1,0 +1,19 @@
+@cpu
+@
+
+@ 
+@else@spu3@
+
+@ u3@cpu
+@
+@
+  @@spu3@
+
+@ u3=
+ a rcoc
+
+@  @cpr@
+
+@  @c @cprcoc
+
+@  @u

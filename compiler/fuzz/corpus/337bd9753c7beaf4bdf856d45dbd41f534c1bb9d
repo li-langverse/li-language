@@ -1,0 +1,47 @@
+@cpu
+@
+@
+  @@spu3@
+
+@ u3@
+
+@  @c@cpu
+@
+@
+  @@spu3@
+
+@ u3@cpu
+@
+@
+  @@spu3@
+
+@ u3@
+
+@  @cprcoc
+
+@  @cpr@@ u3@cpu
+#
+@
+  @@spu3@
+
+@ u3@
+
+@  @cprcoc
+
+@  @cpr@
+
+@  @c @cprcoc
+
+@  @cproc@#=@@
+
+@ u3@
+
+@  @cprcoc
+
+@  @cpr@
+
+@  @c @cprcoc@ cprcoc
+
+@  @cpr@@ u3cprA @cprcoc
+r 
+@ @
