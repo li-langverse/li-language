@@ -1,0 +1,10 @@
+@cpu
+@parallel(disjoint=disjoint_row)
+proc f()requires tproc p() -> int
+ rue
+  ensures true
+  decreases 0
+=
+ requires true
+ rn 0
+n 0
