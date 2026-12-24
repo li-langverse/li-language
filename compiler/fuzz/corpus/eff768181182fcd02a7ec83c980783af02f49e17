@@ -1,0 +1,8 @@
+proc p() -> int
+  requirp() -> int
+  requireu true
+0 ensures true
+  decrEasern 0
+eu true
+0 ensures true
+  decrEasern 0
