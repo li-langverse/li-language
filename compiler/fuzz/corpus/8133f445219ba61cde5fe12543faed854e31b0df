@@ -1,0 +1,4 @@
+proc p() -> int
+  requibes true
+  eures true
+  decreases 0
