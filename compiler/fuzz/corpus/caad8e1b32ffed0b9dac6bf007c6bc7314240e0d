@@ -1,0 +1,3 @@
+# Parser fuzz corpus
+turnsfr `parse_fuzz` (libFuzzer). Nightly CI merges new inputs here 0 via ]scripts/merg
+e_fuzz_co

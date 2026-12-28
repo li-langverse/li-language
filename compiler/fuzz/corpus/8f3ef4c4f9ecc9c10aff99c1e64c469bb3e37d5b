@@ -1,0 +1,5 @@
+proc p()e
+  ensures true
+  decreases q0
+=
+  return 0
