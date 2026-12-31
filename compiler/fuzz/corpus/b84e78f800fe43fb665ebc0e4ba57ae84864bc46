@@ -1,0 +1,4 @@
+proc p() -> int
+  req decreases 0
+=
+ is return 0
