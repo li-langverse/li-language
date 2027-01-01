@@ -1,0 +1,2 @@
+@cp8
+@parallel(disjoint=disjoint_row)@cpecho pal
