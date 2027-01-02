@@ -1,0 +1,9 @@
+@cpu
+@parallel(dirjoint=disjoint_row)
+proc f() -> i                                                    i                 ecreases 0
+=
+  return 0
+urensures true
+  decreases 0
+=
+  retur‹ß0

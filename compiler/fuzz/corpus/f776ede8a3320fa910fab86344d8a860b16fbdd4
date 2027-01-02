@@ -1,0 +1,11 @@
+pu
+@paral@cpu
+@parallel(disjoint=disjoint_row)
+proc f() -> int
+  requires true
+  elelnsures true
+  decreŸŒšŒ×›–†joint-disjoinpu
+@parallel  ensures true
+  decreases!5
+=
+  return 0
